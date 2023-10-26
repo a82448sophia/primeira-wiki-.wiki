@@ -73,7 +73,7 @@ if __name__ == '__main__':
 imagens é como se fossem links, para um ! no inicio
 
 ![Estudar onde é bom viver]
-(https://www.ualg.pt/sites/default/files/inline-images/estudar_3.png)
+(https://www.ualg.pt/sites/default/files/online-images/estudar_3.png)
 
 
  
