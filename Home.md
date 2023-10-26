@@ -38,4 +38,36 @@ Pode-se "misturar" simbolos diferentes na mesma lista, mas o mais "comum" é usa
    1. cozidos
    2. crus
 
+## Formatação
 
+* _itálico_, escrevendo o texto entre dois _
+* **negrito**, utilizando dois **  no inicio e dois ** no  fim
+* ~~rasurado~~, é obtido com dois ~~ no inicio e dois ~~ no fim
+* ``fonte monoespaçada``
+
+## Citação de texto
+
+> To be or not to be
+>
+> --William Shakespear
+
+## Código
+
+Caso queiram escrevr um "bocado" de código na mesma linha `print("Hello World")`.
+
+Se fro necessário uma listagem de código, deve-se usar três `
+
+```python
+if __name__ == '__main__':
+    print("Hello World")
+```
+
+## Links
+
+* [UAlg](https://ualg.pt)
+* Um llink para o ficheiro [README]() no mesmo repositório
+
+## Imagens
+
+
+ 
