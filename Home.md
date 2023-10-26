@@ -67,6 +67,11 @@ if __name__ == '__main__':
 * [UAlg](https://www.ualg.pt)
 * Um link para o ficheiro [README]() no mesmo repositório 
 (../blob/main/README.md) no mesmo repositório
+*
+*
+*
+
+[Voltar ao inicio](#A-sintaxe-básica-do-Markdown)
 
 ## Imagens
 
