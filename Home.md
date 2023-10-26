@@ -65,7 +65,8 @@ if __name__ == '__main__':
 ## Links
 
 * [UAlg](https://ualg.pt)
-* Um llink para o ficheiro [README]() no mesmo repositório
+* Um link para o ficheiro [README]() no mesmo repositório 
+(../blob/main/README.md) no mesmo repositório
 
 ## Imagens
 
